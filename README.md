@@ -4,12 +4,12 @@ A production-ready customer onboarding application built with React, TypeScript,
 
 ## Features
 
-- **Multi-Step Form**: Intuitive step-by-step onboarding process
+- **Multi-Step Form**: Intuitive step-by-step onboarding process.
 - **Form Validation**: Real-time validation with helpful error messages
-- **Progress Tracking**: Visual progress indicator showing completion status
-- **Responsive Design**: Mobile-first design that works on all devices
-- **Type Safety**: Full TypeScript implementation with no `any` types
-- **Modern Stack**: Built with React 18, TypeScript 5, and Tailwind CSS 3
+- **Progress Tracking**: Visual progress indicator showing completion status.
+- **Responsive Design**: Mobile-first design that works on all devices.
+- **Type Safety**: Full TypeScript implementation with no `any` types.
+- **Modern Stack**: Built with React 18, TypeScript 5, and Tailwind CSS 3.
 
 ## Tech Stack
 
